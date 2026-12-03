@@ -47,6 +47,7 @@ Sorted by [zerotrac contest rating](https://zerotrac.github.io/leetcode_problem_
 - [ ] [2959. Number of Possible Sets of Closing Branches](https://leetcode.com/problems/number-of-possible-sets-of-closing-branches/description/) · 2077
 - [ ] [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/description/) · 2085
 - [ ] [3710. Maximum Partition Factor](https://leetcode.com/problems/maximum-partition-factor/description/) · 2135
+- [ ] [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/) · 2419
 - [ ] [3666. Minimum Operations to Equalize Binary String](https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/description/?envType=daily-question&envId=2026-02-27) · 2477
 - [ ] [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/6096049/beats-100-wild-fire-solution-easy-and-si-dxb2/) · 2651
 
